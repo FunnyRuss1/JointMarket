@@ -1,0 +1,22 @@
+name: JointMarket
+version: '1.0.0'
+main: ru.jointmarket.JointMarketPlugin
+api-version: '1.16'
+author: JointMarket
+depend: [Vault]
+
+commands:
+  market:
+    description: Открыть рынок
+    aliases: [jm]
+
+permissions:
+  jointmarket.use:
+    description: Открывать рынок
+    default: true
+  jointmarket.sell:
+    description: Выставлять предметы на рынок
+    default: true
+  jointmarket.admin:
+    description: Перезагружать конфигурацию JointMarket
+    default: op

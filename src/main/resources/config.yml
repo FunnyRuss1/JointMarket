@@ -1,0 +1,26 @@
+menus:
+  market-title: '&fꈁꀀꈂꌗꈂꀁꈃ&0ꄙ'
+  my-title: '&fꈁꀀꈂꌗꈂꀁꈃ&0ꄙ'
+  buy-title: '§fꈁꀀꈂꌉꈂꀁ§0ꈃꄙ&r'
+
+prices:
+  min: 1
+  max: 1000000
+
+limits:
+  listings-per-player: 28
+
+selling:
+  allow-arrows: false
+  allow-potions-and-enchanted-books: false
+  allow-enchanted-items: false
+  allow-armor: false
+  allow-weapons: false
+  allow-spawn-eggs-and-spawners: false
+  blacklist:
+    - PLAYER_HEAD
+    - TOTEM_OF_UNDYING
+    - SHIELD
+    - TRIDENT
+    - BOW
+    - CROSSBOW
